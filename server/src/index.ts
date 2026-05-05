@@ -5,7 +5,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 // Routes
-import { router } from './route/route.js';
+import { foodRouter } from './route/food.route.js';
 import { authRouter } from './auth/auth.routes.js';
 
 // Express/Server setup
@@ -27,7 +27,7 @@ app.use(
 );
 
 // App Use Routes
-app.use(router);
+app.use(foodRouter);
 app.use(authRouter);
 
 const PORT = process.env.SERVER_PORT || 3001;
