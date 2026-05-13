@@ -10,6 +10,7 @@ import { Loading } from './components/loading/loading';
 import { Register } from './components/register/register';
 import { VerifyScreen } from './components/validation/verify_screen';
 import { CheckEmailScreen } from './components/validation/check_email_screen';
+import { RecipeHub } from './components/recipe_hub/recipe_hub';
 
 // Routes
 import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router';
@@ -90,6 +91,14 @@ function App() {
                     element={
                         <ProtectedRoute user={user} loading={loading}>
                             {(user) => <TrackPantry userId={user.id} />}
+                        </ProtectedRoute>
+                    }
+                />
+                <Route
+                    path="/recipes"
+                    element={
+                        <ProtectedRoute user={user} loading={loading}>
+                            {(user) => <RecipeHub userId={user.id} />}
                         </ProtectedRoute>
                     }
                 />
