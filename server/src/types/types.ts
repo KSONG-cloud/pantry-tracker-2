@@ -41,3 +41,16 @@ export type PantryRow = Partial<{
 }>;
 
 export type PantryEdit = PantryRow & Partial<{ food_name: string }>;
+
+export type Recipe = {
+    title: string;
+    ingredients: string[];
+    prepTime: number | null;
+    cookTime: number | null;
+    totalTime: number | null;
+    servings?: number;
+    imageUrl: string | null;
+    sourceUrl?: string;
+    originalSiteRating?: number;
+    communityRating?: number;
+};
