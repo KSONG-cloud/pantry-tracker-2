@@ -121,3 +121,59 @@
     cursor: pointer;
     align-self: flex-end;
 }
+
+/* TODO: Double check and fix */
+/* TODO: Fix Sliding Bubble Positioning */
+
+/* --- The Nav Bar --- */
+.nav-container {
+    display: flex;
+}
+
+.nav-bar {
+    display: flex;
+    position: relative;
+    background-color: #f3f4f6; /* Light gray background of the whole pill */
+    border-radius: 9999px; /* Makes it a pill shape */
+    padding: 4px;
+}
+
+/* --- The Sliding Bubble --- */
+.active-bubble {
+    position: absolute;
+    top: 4px;
+    left: 55px;
+    bottom: 4px;
+    /* We calculate the width by dividing 100% by the number of tabs (3 tabs = 33.33%) */
+    width: calc(100% / 3);
+    background-color: white;
+    border-radius: 9999px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    /* This transition is what makes it slide smoothly when the index changes! */
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+}
+
+/* --- The Text Tabs --- */
+.nav-tab {
+    position: relative;
+    z-index: 2; /* Keeps the text ON TOP of the white sliding bubble */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #6b7280;
+    font-weight: 500;
+    padding: 8px 24px;
+    border-radius: 9999px;
+    transition: color 0.3s ease;
+}
+
+/* Change text color slightly when active */
+.nav-tab.active {
+    color: #111827;
+}
+
+.nav-tab:hover:not(.active) {
+    color: #374151;
+}
