@@ -1,6 +1,6 @@
 import { fetchJson } from './fetchJson';
 
-const BASE_URL = import.meta.env.VITE_API_URL;
+import { BASE_URL } from './fetchJson';
 
 export const accountApi = {
     getAccount: () => fetchJson(`${BASE_URL}/account`),

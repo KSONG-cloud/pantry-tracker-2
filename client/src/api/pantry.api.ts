@@ -1,7 +1,7 @@
 import { fetchJson } from './fetchJson';
 import type { FoodUnitType, FoodEditType } from '../types/food';
 
-const BASE_URL = import.meta.env.VITE_API_URL;
+import { BASE_URL } from './fetchJson';
 
 export const getPantry = () =>
     fetchJson<FoodUnitType[]>(`${BASE_URL}/pantry`, { credentials: 'include' });
