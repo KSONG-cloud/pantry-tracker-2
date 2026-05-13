@@ -12,7 +12,7 @@ import { AccountTab } from './account_tab';
 import type { User } from '../../types/account';
 
 // React
-import { useNavigate, Link, useLocation } from 'react-router';
+import { useNavigate, useLocation } from 'react-router';
 
 // Navigation structure
 const navItems = [
