@@ -13,7 +13,7 @@ import {
 } from '../controller/recipe.controller.js';
 
 // Utils
-import { saveRecipeFromUrl } from '../../utils/recipeController.js';
+import { saveRecipeFromUrl } from '../utils/recipeController.js';
 
 const recipeRouter = Router();
 

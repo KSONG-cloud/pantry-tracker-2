@@ -9,7 +9,7 @@
 import * as cheerio from 'cheerio';
 
 // Types
-import type { Recipe } from '../src/types/types.js';
+import type { Recipe } from '../types/types.js';
 
 /**
  * Fetches a recipe from the given URL and extracts the JSON-LD Recipe data

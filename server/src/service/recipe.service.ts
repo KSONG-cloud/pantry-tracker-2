@@ -1,7 +1,7 @@
 // Repositories
 import * as recipeRepository from '../database/recipe.repository.js';
 
-import { scrapeRecipe } from '../../utils/recipeScraper.js';
+import { scrapeRecipe } from '../utils/recipeScraper.js';
 
 export const getSavedRecipesByUser = async (userId: number) => {
     // Business logic lives here

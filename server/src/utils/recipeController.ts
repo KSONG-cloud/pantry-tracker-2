@@ -7,7 +7,7 @@ import type { Request, Response } from 'express';
 // Services
 import { scrapeRecipe } from './recipeScraper.js';
 import { parseIngredient } from './ingredientParser.js';
-import { pool } from '../src/database/database.js';
+import { pool } from '../database/database.js';
 
 export async function saveRecipeFromUrl(req: Request, res: Response) {
     if (!req.user) {
