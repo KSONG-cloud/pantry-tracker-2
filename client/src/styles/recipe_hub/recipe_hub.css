@@ -1,0 +1,98 @@
+.recipe-hub {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: sans-serif;
+}
+
+/* --- Section --- */
+
+.recipe-hub-section.saved-recipes,
+.recipe-hub-section.recommended-recipes {
+    margin-bottom: 48px;
+}
+
+.recipe-hub-section.header {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    align-items: center;
+}
+
+.recipe-hub-section.actions {
+    display: flex;
+    gap: 16px;
+}
+
+/* --- Buttons --- */
+button {
+    padding: 4px 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+/* --- Typography & Empty States --- */
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+.empty-state {
+    color: #6b7280;
+    font-style: italic;
+    width: 100%;
+}
+
+/* --- Horizontal Scroll (The Cookbook) --- */
+
+.scroll-container.horizontal {
+    display: flex;
+    overflow-x: auto;
+    gap: 24px;
+    padding-bottom: 16px; /* Space for the scrollbar */
+}
+
+/* --- Vertical Grid (Pantry Matches) --- */
+.matches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+/* --- Recipe Card --- */
+.recipe-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    background: white;
+    width: 20%;
+}
+
+.recipe-card.horizontal {
+    min-width: 200px;
+}
+
+.recipe-card.vertical {
+    width: 100%;
+}
+
+.recipe-card-image {
+    background-color: #e5e7eb;
+
+    height: 150px;
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 12px;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.recipe-card h3 {
+    margin: 0;
+    font-size: 1rem;
+}
