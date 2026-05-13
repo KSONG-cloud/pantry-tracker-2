@@ -25,3 +25,5 @@ export async function fetchJson<T>(
 
     return res.json();
 }
+
+export const BASE_URL = import.meta.env.VITE_API_URL;
